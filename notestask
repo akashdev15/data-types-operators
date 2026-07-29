@@ -1,0 +1,77 @@
+Task 1: Declare Variables (Easy)
+
+Create variables using different data types.
+
+
+Task 2: Find Data Types
+
+Create the following variables and print their values.
+
+string
+number
+boolean
+null
+undefined
+
+Task 3: Arithmetic Operators
+
+Create two numbers:
+
+Print:
+
+Addition (+)
+Subtraction (-)
+Multiplication (*)
+Division (/)
+Modulus (%)
+Exponent (**)
+
+
+Task 4: Assignment Operators
+
+Start with:
+
+let x = 10;
+
+Perform one by one:
+
+
+
+
+Task 5: Comparison Operators
+
+Using:
+
+
+
+Print the results of:
+
+==
+===
+!=
+!==
+>
+<
+>=
+<=
+
+
+Task 6: Logical Operators
+
+Create:
+
+
+DriviniLisens eleigible or not 
+
+voter id also 
+
+
+
+Challenge ⭐
+
+Given:
+
+let a = 10;
+let b = "10";
+
+Predict and verify the output of:
